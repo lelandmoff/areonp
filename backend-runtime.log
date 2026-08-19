@@ -1,0 +1,83 @@
+[34mXMPP[0m: XMPP and Matchmaker started listening on port 7777
+[32mBACKEND[0m: App listening on 0.0.0.0:3551
+[32mBACKEND[0m:   Radmin clients should point BACKEND_URL at: http://26.5.239.89:3551
+[32mBACKEND[0m:   LAN clients can use: http://26.252.34.127:3551
+[32mBACKEND[0m: Redirect API listening on 0.0.0.0:8080
+[32mBACKEND[0m:   Radmin clients should point BACKEND_URL at: http://26.5.239.89:8080
+[32mBACKEND[0m:   LAN clients can use: http://26.252.34.127:8080
+[32mBACKEND[0m: App successfully connected to MongoDB!
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (13ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (2ms)
+[33mBOT[0m: Bot is up and running!
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (57ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (1ms)
+[33mBOT[0m: Registered 13 Discord commands.
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (4ms)
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.
+[32mBACKEND[0m: OAuth password login for donut (0ae6e00322a341eab5dd032b1c78e753)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (62ms)
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (3ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (1ms)
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (55ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (0ms)
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (4ms)
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.
+[32mBACKEND[0m: Game server process started (api): pid=32524 command="D:\Users\dcar\projects\projectLucid\Phoenix-main\Phoenix-main\x64\Release\Phoenix.exe"
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (2ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (1ms)
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (59ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (1ms)
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (4ms)
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.
+[32mBACKEND[0m: OAuth password login for donut (0ae6e00322a341eab5dd032b1c78e753)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (63ms)
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (3ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (1ms)
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (60ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (0ms)
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (3ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (2ms)
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (58ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (1ms)
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (2ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (1ms)
+[32mBACKEND[0m: OAuth password login for host (f7f3c93dc16c4f05b760a91c565975ea)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (58ms)
+[32mBACKEND[0m: DELETE /account/api/oauth/sessions/kill?killType=OTHERS_ACCOUNT_CLIENT_SERVICE -> 204 (1ms)
+[34mXMPP[0m: XMPP websocket connected.
+[34mXMPP[0m: An xmpp client with the displayName host has logged in.
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 200 (3ms)
+[32mBACKEND[0m: Stopping game server process (api): pid=32524
+[32mBACKEND[0m: Game server process exited: code=1 signal=none
+[34mXMPP[0m: An xmpp client with the displayName host has logged out.

@@ -1,0 +1,19 @@
+[34mXMPP[0m: XMPP and Matchmaker started listening on port 7777
+[32mBACKEND[0m: App listening on 0.0.0.0:3551
+[32mBACKEND[0m:   Radmin clients should point BACKEND_URL at: http://26.5.239.89:3551
+[32mBACKEND[0m:   LAN clients can use: http://26.5.239.89:3551
+[32mBACKEND[0m: Redirect API listening on 0.0.0.0:8080
+[32mBACKEND[0m:   Radmin clients should point BACKEND_URL at: http://26.5.239.89:8080
+[32mBACKEND[0m:   LAN clients can use: http://26.5.239.89:8080
+[32mBACKEND[0m: App successfully connected to MongoDB!
+[33mBOT[0m: Bot is up and running!
+[33mBOT[0m: Registered 13 Discord commands.
+[32mBACKEND[0m: POST /account/api/oauth/token -> 400 (11ms)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 400 (0ms)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 400 (1ms)
+[32mBACKEND[0m: GET /account/api/oauth/verify -> 401 (1ms)
+[32mBACKEND[0m: POST /epic/oauth/v2/token -> 400 (1ms)
+[32mBACKEND[0m: OAuth client_credentials token issued for ec684b8c687f479fadea3cb2ad83f5c6
+[32mBACKEND[0m: POST /account/api/oauth/token -> 200 (5ms)
+[32mBACKEND[0m: GET /fortnite/api/cloudstorage/system/DefaultEngine.ini -> 200 (1ms)
+[32mBACKEND[0m: POST /account/api/oauth/token -> 400 (3ms)
